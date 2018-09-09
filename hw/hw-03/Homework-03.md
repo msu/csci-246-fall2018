@@ -48,13 +48,13 @@ Section 8.2, Problem 21.
 
 Section 8.3, Problem 23.
 
-### Question 4 (15 Points)
+### Question 4 (20 Points)
 
 Section 2.1, Problems 20 and 22.
 
-### Question 5 (15 Points)
+### Question 5 (10 Points)
 
-Section 2.2, Problem 40.
+Section 2.3, Problem 40.
 
 ### Question 6 (20 Points)
 
