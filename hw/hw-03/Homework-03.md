@@ -70,11 +70,18 @@ please provide proper citations.
 * Augustus De Morgan
 * Carl Frederich Gauss 
 
-## Bonus Question (5 Points)
+### Bonus Question (5 Points)
 
-TODO: LaTex URL
+Use the LaTex [hyperref package](https://en.wikibooks.org/wiki/LaTeX/Hyperlinks)
+to add a link to an external Resource (e.g., a Wikipedia article) by adding **a
+footnote** that includes a URL **using the command** `\ul{LINK}`, where LINK is the
+full URL to your resurce.
 
-------------------
+Note: Remember that we require you to list all resources at the TOP of a page.
+So, if you will be using in text footnotes, please add the following line to the
+top of the problem that uses a footnote reference: `References to online
+resources are provided as footnotes.`
+
 
 
 
