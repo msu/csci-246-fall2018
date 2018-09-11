@@ -82,6 +82,3 @@ So, if you will be using in text footnotes, please add the following line to the
 top of the problem that uses a footnote reference: `References to online
 resources are provided as footnotes.`
 
-
-
-
