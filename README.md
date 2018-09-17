@@ -9,7 +9,7 @@ Course Catalog Description: This course covers logic, discrete probability, recu
 The folders in this repository contain all materials for this class.
 
 - lec_notes: Copies of lecture notes and board photos.
-- hw: homework assignments, as well as a LaTex template for your submissions. 
+- assignments: week-by-week practice problems and homework assignments, as well as a LaTex template for your submissions. 
 
 The schedule is at the bottom of this Markdown file.  If you want to learn more
 about Markdown, check out [this tutorial](https://www.markdowntutorial.com/).
