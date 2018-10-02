@@ -62,7 +62,7 @@ a. The function f(x) = 2x^2 is O( 4x ).
 
 b. The function g(x) = 3x is \Omega(x).
 
-c. The function h(x) = n^2 + \log n  is O (n^2).
+c. The function h(x) = x^2 + \log x  is O (x^2).
 
 d. The fnction k(x) = 5x^2 + x is \Theta(x).
 
