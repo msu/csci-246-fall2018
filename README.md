@@ -66,8 +66,8 @@ By the end of this course, a student will:
 Your grade for this class will be determined by:
 
 - 5% Attendance 
-- 30% Homework
-- 10% Online Quizzes 
+- 30% Homework (top 10 counted)
+- 10% Online Quizzes (top 10 counted)
 - 20% Midterm I
 - 20% Midterm II
 - 15% Final 
@@ -78,7 +78,7 @@ B-, above 70 will earn at leat a C-, and above 60 will earn at least D-.
 ### Policy on Class Attendance
 
 Class attendance and participation is required.  Attendance will be randomly
-taken throughout the semester.
+taken throughout the semester.  Class Attendance grade is all-or-nothing, and you must attend 75% of the classes where attendance is taken.
 
 ### Policy on Homework 
 
