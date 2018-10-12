@@ -44,18 +44,43 @@ Section 5.5, Problem 42.
 Section 5.5, Problems 7 and 32. 
 
 ### Question 5 (20 Points)  
-TODO: This problem will be added on Friday, 12 October.
+In the Four Colors Suffice book, we saw the definition of Euler's Formula for a
+finite decomposition of a Sphere or 2-plane into vertices, edges, and faces.
+
+5.1 What is the other formula known as Euler's formula?
+
+5.2 Consider the following construction: Start with a solid cube.  Then, slice
+off a small region around eachvertex (image you have a sharp knife, so you take
+off a tetrahedron at each corner).  How many vertices, edges, and faces are on
+the surface of this object before and after this operation? What polyhedron is this?
+
+5.3 Draw a projectin of the octahedron onto th plane such that edges only
+intersect at vertics.  Can every polyhedron be drawn in such a way?
+
+5.4 If we have a tree T=(V,E), what is |V|-|E|?  Be sure to prove your claim. 
 
 ### Question 6 (5 Points)
 Choose one of the following people and explain _in your own words_ why they are
 important in the history of computer science.  If you use external resources,
 please provide proper citations.
 
+* Augustin-Louis Cauchy
+* Euclid
+* Leonhard Euler
 * Fibonacci (Leonardo of Pisa)
-* Joseph Louis Lagrange
+* Christian Goldbach
 * Richard Stallman
 
-### Bonus Question (5 Points)
+### Bonus Question A (5 Points)
 
 In LaTex, use super-scrips and sub-scripts in math mode in one of the solutions
 to a homework problem.
+
+### Bonus Question B (5 Points)
+
+One thing that we need to consider as computer scientists is making our products
+(software, technical papers) accessible to a wide range of people. When
+designing GUIs or writing technical papers (e.g., journal papers or even
+homework solutions), explain five things that you could do to make your product
+more accessible to people who might be colorblind or colorweak (or have a bad
+computer screen).
