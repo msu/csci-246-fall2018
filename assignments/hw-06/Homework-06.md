@@ -31,7 +31,7 @@ forget to list your collaborators at the beginning of each solution you submit.*
 ### Question 1 (20 Points)
 
 1.1 Prove that f(x) = 2^x + x^2 is O(4^x).
-1.2 Is it true that g(x) = 4^x + x is f(x)? Prove it.
+1.2 Is it true that g(x) = 4^x + x is O(f(x))? Prove it.
 
 ### Question 2 (15 Points)
 The Fibonacci numbers are defined as follows: F_0=F_1=1. F_n=F_{n-1} + F_{n-2}
