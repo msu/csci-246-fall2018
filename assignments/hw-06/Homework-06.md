@@ -12,7 +12,7 @@ in office hours.  Working through these problems is also a great starting point
 for studying for the exams.
 
 * Additional reading: EF lectures 11 and 12; 4CT Ch. 3.
-* Epp 5.5 (Defining Sequences Recursively): Problems 1-5, 15, 19, 31, 40.
+* Epp 5.5 (Defining Sequences Recursively): Problems 1-5, 11, 15, 19, 31, 40.
 * Epp 5.6 (Solving Recurrence Relations by Iteration): Problems 1, 3-6, 18-19 
 * Additional reading: EF lectures 4 and 5; 4CT Ch. 4.
 
