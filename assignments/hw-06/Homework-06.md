@@ -54,7 +54,7 @@ off a small region around eachvertex (image you have a sharp knife, so you take
 off a tetrahedron at each corner).  How many vertices, edges, and faces are on
 the surface of this object before and after this operation? What polyhedron is this?
 
-5.3 Draw a projectin of the octahedron onto th plane such that edges only
+5.3 Draw a projection of the octahedron onto the plane such that edges only
 intersect at vertics.  Can every polyhedron be drawn in such a way?
 
 5.4 If we have a tree T=(V,E), what is |V|-|E|?  Be sure to prove your claim. 
