@@ -37,7 +37,7 @@ Section 8.5, Problem 30.
 
 ### Question 3 (20 Points)
 
-3.1 What is gcf(91,42)? 
+3.1 What is gcd(91,42)? 
 
 3.2 What is lcm(37,15)?  (Note: lcm was defined in Exercise Set 8.5 of the text,
 right before practice problem 12).
