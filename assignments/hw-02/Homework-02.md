@@ -1,4 +1,4 @@
-# CSCI 246, Homework 01
+# CSCI 246, Homework 02
 
 The deadline for handing in this homework is Tuesday, 11 September 2018 at 23:59.
 No late assignments will be accepted.
