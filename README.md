@@ -251,14 +251,14 @@ Student Services within the first two weeks of class.
 - Topics: Conditional Probability, Random Variables, Expected Values
 - Reading:  EF Lecture 16, 17; CT Ch 8
 - Homework-08: due Tuesday (6 November 2018)
-- Online Quiz 11: due Wednesday (7 November 2018)
+- Online Quiz 11: due Thursday (8 November 2018)
 
 ### Week 12 (12 November 2018)
 - Nov. 12 is Veterans day.  Enjoy the holiday!
 - Topics: Probability in Hashing
 - Reading:  EF Lecture 18; CT Ch 9
 - Homework-09: due Tuesday (13 November 2018)
-- Online Quiz 12: due Wednesday (14 November 2018)
+- Online Quiz 12: due Thursday (15 November 2018)
 
 ### Week 13 (19 November 2018)
 - Nov. 21 and 23 are part of Thanksgiving Break.  Enjoy the holidays!
@@ -270,13 +270,13 @@ Student Services within the first two weeks of class.
 - Topics: Trees, Tours
 - Reading: Epp. 10.1-10.3; EF Lectures 20, 21; 4CT Ch 10
 - Homework-11: due Tuesday (27 November 2018)
-- Online Quiz 13: due Wednesday (28 November 2018)
+- Online Quiz 13: due Thursday (29 November 2018)
 
 ### Week 15 (3 December 2018)
 - Topics: Graphs, Matching, Bipartite Graphs, Pigeonhole Principle
 - Reading: Epp. 9.4; - Reading:  EF Lectures 22, 23; 4CT Ch 11
 - Homework-12: due Tuesday (4 December 2018)
-- Online Quiz 14: due Wednesday (5 December 2018)
+- Online Quiz 14: due Thursday (6 December 2018)
 
 ### Finals Week
 - **Cumulative Final Exam: 4:00-5:50pm Dec. 10** ([Fall 2018 finals schedule](http://www.montana.edu/registrar/exams/201870%20Finals%20Week%20Schedule_Version%20B.pdf))
