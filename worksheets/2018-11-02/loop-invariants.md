@@ -1,6 +1,6 @@
 # 12 November 2018, In-Class Activity
 
- Read Dr.~Ernst's 
+ Read Dr. Ernst's 
         notes on Loop Invariants. Keeping that in
         mind, we will prove correctness of a loop.
 
@@ -24,7 +24,7 @@ array.  Use a while-loop in your algorithm.
                 function such that $Y$ is a well-ordered set, $D(i)$ is strictly
                 decreasing, and $D(i)$ can be interpreted as a function value
                 \emph{on the $i^{th}$ iteration of a loop}.  What are $Y$ and
-                $D$ in \texttt{searchFirstOfK}?
+                $D$ in the while loop?
 10.  What is the minimum value of $Y$?
 11.  Show that the loop will terminate in iteration $i$, where
                 $D(i)$ is the minimum value of~$Y$.
