@@ -40,8 +40,11 @@ Use induction to prove that a tree always has one more vertex than edges.
 Use Master's theorem to solve the following recurrence relations.  If you use
 cases one or three, be sure to state what \epsilon should be.
 
-2.1 T(n) = 9 T(n/3) + n
-2.1 T(n) = T(n/2) + 1
+###2.1 
+T(n) = 9 T(n/3) + n
+
+###2.2 
+T(n) = T(n/2) + 1
 
 ### Question 3 (20 Points)
 The following is an ecrypted message: DUR OR MNSG. 
