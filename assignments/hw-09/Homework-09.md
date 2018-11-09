@@ -1,7 +1,7 @@
 # CSCI 246, Week 11 
 
 The following practice and homework problems go along with the lectures from
-Weeks 9 and 10 of the course.
+Weeks 10 and 11 of the course.
 
 ## Practice Problems
 
