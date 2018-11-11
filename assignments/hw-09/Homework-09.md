@@ -65,3 +65,6 @@ please provide proper citations.
 
 ### Extra Credit (5 Points)
 
+What is the most important skill or concept that you have learned in a CS (or
+related) class to date? Why?  In your own words, write a one-page response to
+this question.
