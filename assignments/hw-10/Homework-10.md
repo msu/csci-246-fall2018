@@ -38,13 +38,13 @@ Let $H(x)$ be defined by $H(x)=x mod 25$.
 
 3.1 Given two random integers $x$ and $y$,
 chosen iid from the uniform distribution on the
-set {1, 2, ..., 25}, what is the probability $H(x)=H(y)$?
+set {1, 2, ..., 100}, what is the probability $H(x)=H(y)$?
 
 3.2 What is the expected number of collisions when computing $H(x)$ for
-ten integers chosen iid from the uniform distribution on the set {1,2,...,25}?
+ten integers chosen iid from the uniform distribution on the set {1,2,...,100}?
 
 3.3 What is the expected number of integers we need to choose, iid from 
-the uniform distrubition on the set {1,2,...,25}, and hash before we have
+the uniform distrubition on the set {1,2,...,100}, and hash before we have
 an element located at each index of our hash table?
 
 ### Question 5 (10 Points)
