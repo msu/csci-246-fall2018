@@ -269,7 +269,7 @@ Student Services within the first two weeks of class.
 ### Week 14 (26 November 2018)
 - Topics: Trees, Tours
 - Reading: Epp. 10.1-10.3; EF Lectures 20, 21; 4CT Ch 10
-- Homework-11: due Tuesday (27 November 2018)
+- Homework-11: due Wednesday (28 November 2018)
 - Online Quiz 13: due Thursday (29 November 2018)
 
 ### Week 15 (3 December 2018)
