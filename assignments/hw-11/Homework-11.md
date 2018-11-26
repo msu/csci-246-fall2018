@@ -15,7 +15,7 @@ for studying for the final exam.
 
 ## Homework Problems
 
-The deadline for handing in this homework is Tuesday, 13 November 2018 at 23:59.
+The deadline for handing in this homework is Wednesday, 28 November 2018 at 23:59.
 No late assignments will be accepted. 
 
 Homework must be neatly typeset,
