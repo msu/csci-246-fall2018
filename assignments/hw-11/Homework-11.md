@@ -35,7 +35,7 @@ Compute the probability distribution, expectation, and variance of the following
 random variables:
 
 ####1.1 
-The nuber of heads when flipping a top-heavy coin three times, where the probability of
+The number of heads when flipping a top-heavy coin three times, where the probability of
 flipping a head is 75%.  (Heads = H = 1; Tails = T = 0).
 
 ####1.2 
